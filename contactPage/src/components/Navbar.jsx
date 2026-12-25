@@ -1,10 +1,10 @@
 import React from "react";
 import { Link } from "react-router-dom";
-import './Navbar.scss'
+import styles from './Navbar.module.scss'
 
 const Navbar = () => {
   return (
-    <nav>
+    <nav className={`${styles.navBar} container`}>
       <div className="nav-logo">
         <img src="/images/logo.png.png" alt="Do Some Coding Logo" />
       </div>

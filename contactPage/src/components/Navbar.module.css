@@ -1,0 +1,13 @@
+.navBar {
+  padding: 0 8px;
+  display: flex;
+  height: 72px;
+  align-items: center;
+  justify-content: space-between;
+}
+.navBar ul {
+  display: flex;
+  gap: 24px;
+  list-style: none;
+  font-weight: 500;
+}/*# sourceMappingURL=Navbar.module.css.map */
