@@ -1,13 +1,15 @@
-import React from 'react'
-import { MdMessage } from "react-icons/md";
-import styles from './Button.module.scss'
-const Button = () => {
-  return (
-    <button className={`${styles.primary_btn}`}>
-      <MdMessage />
-      VIA SUPPORT CHAT
-    </button>
-  )
-}
+import React from "react";
+import styles from "./Button.module.scss";
 
-export default Button
+
+const Button = ({isOutline, icon, text}) => {
+
+  return (
+    <button className={isOutline ? styles.outline_btn : styles.primary_btn}>
+      {icon}
+      {text}
+    </button>
+  );
+};
+
+export default Button;
