@@ -1,12 +1,17 @@
-import React from 'react'
-import StartGame from './components/StartGame'
+import React, { useState } from "react";
+import StartGame from "./components/StartGame";
+import GamePlay from "./components/GamePlay";
 
 const App = () => {
-  return (
-    <div>
-      <StartGame />
-    </div>
-  )
-}
+  const [isGameStarted, setIsGameStarted] = useState(true);
 
-export default App
+  const toggleGamePlay = () => {
+    setIsGameStarted((prev) => !prev);
+  };
+
+  return <>{isGameStarted ? <GamePlay /> : <StartGame 
+  toggle={toggleGamePlay}
+  />}</>;
+};
+
+export default App;
