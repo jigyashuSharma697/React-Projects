@@ -1,8 +1,7 @@
 import React, { useState } from "react";
 
-const NumberSelector = () => {
+const NumberSelector = ({ selectedNumber, setSelectedNumber }) => {
   const arr = [1, 2, 3, 4, 5, 6];
-  const [selectedNumber, setSelectedNumber] = useState();
 
   console.log(selectedNumber);
 
