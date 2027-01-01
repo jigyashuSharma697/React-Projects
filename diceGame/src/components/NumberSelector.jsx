@@ -1,9 +1,15 @@
-import React, { useState } from "react";
-
-const NumberSelector = ({ selectedNumber, setSelectedNumber }) => {
+const NumberSelector = ({
+  selectedNumber,
+  setSelectedNumber,
+  setError,
+  error,
+}) => {
   const arr = [1, 2, 3, 4, 5, 6];
 
-  console.log(selectedNumber);
+  const numberSelectorHandler = (value) => {
+    setSelectedNumber(value);
+    setError("");
+  };
 
   return (
     <div className="flex flex-col items-end">
@@ -11,7 +17,7 @@ const NumberSelector = ({ selectedNumber, setSelectedNumber }) => {
         {arr.map((value, i) => (
           <div
             key={i}
-            onClick={() => setSelectedNumber(value)}
+            onClick={() => numberSelectorHandler(value)}
             className={`h-[72px] w-[72px] border border-black grid place-items-center text-[24px] font-bold cursor-pointer ${
               value === selectedNumber
                 ? "bg-black text-white"
